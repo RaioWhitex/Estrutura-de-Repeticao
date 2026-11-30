@@ -1,0 +1,106 @@
+# Exercícios de Laços de Repetição em Java
+
+## Sobre o projeto
+
+Este projeto reúne 10 exercícios práticos desenvolvidos em Java, com foco na utilização das estruturas de repetição `for`, `while` e `do while`.
+
+Os exercícios foram concluídos com o objetivo de aplicar conceitos fundamentais de programação, como contadores, acumuladores, operações matemáticas e controle de fluxo.
+
+## Tecnologias utilizadas
+
+- Java
+- JDK (Java Development Kit)
+- Programação estruturada
+- Estruturas de repetição
+
+## Exercícios desenvolvidos
+
+### 1. Contagem de 1 até 10
+Implementada uma contagem crescente de 1 até 10, utilizando um laço de repetição.
+
+### 2. Contagem regressiva
+Desenvolvida uma contagem regressiva de 10 até 0, seguida da mensagem "Fim da contagem".
+
+### 3. Tabuada
+Criado um programa que recebe um número inteiro previamente definido e apresenta sua tabuada de 1 até 10.
+
+### 4. Soma de 1 até 100
+Implementado um acumulador responsável por somar os números de 1 até 100, obtendo o resultado de 5050.
+
+### 5. Números pares
+Desenvolvida uma repetição que identifica e exibe os números pares entre 1 e 50.
+
+### 6. Números ímpares
+Implementada a exibição dos números ímpares compreendidos entre 1 e 50.
+
+### 7. Contador de vendas
+Criada uma simulação de faturamento baseada na quantidade de vendas realizadas, considerando o valor fixo de R$ 50,00 por venda.
+
+### 8. Caixa registradora
+Desenvolvido um sistema simples de carrinho de compras que utiliza um laço para calcular o valor total dos produtos.
+
+### 9. Tentativas de login
+Implementado um controle de tentativas de login, limitando a quantidade de tentativas a três e exibindo uma mensagem quando o limite é atingido.
+
+### 10. Menu interativo
+Criado um menu utilizando `do while`, com as opções de cadastrar usuário, listar usuários e sair. O menu permanece em execução até que a opção de saída seja selecionada.
+
+## Desafio extra — Comparação entre laços
+
+O desafio extra aborda a resolução de três exercícios utilizando diferentes estruturas de repetição: `for` e `while`.
+
+Os exercícios considerados para comparação foram:
+
+- Contagem de 1 até 10;
+- Tabuada;
+- Soma de 1 até 100.
+
+### Análise
+
+O laço `for` apresentou uma estrutura mais objetiva para situações em que a quantidade de repetições já é conhecida.
+
+O laço `while` também permite resolver esses exercícios, mas exige maior atenção à inicialização e atualização dos contadores.
+
+O `do while` mostrou-se especialmente adequado para o desenvolvimento de menus, pois garante que o bloco seja executado pelo menos uma vez.
+
+## Conceitos praticados
+
+- Estruturas de repetição: `for`, `while` e `do while`;
+- Declaração e manipulação de variáveis;
+- Operadores aritméticos e relacionais;
+- Contadores e acumuladores;
+- Condições de parada;
+- Lógica de programação;
+- Exibição de informações no terminal.
+
+## Como executar
+
+É necessário ter o JDK instalado.
+
+Para compilar um arquivo Java, execute:
+
+```bash
+javac NomeDoArquivo.java
+```
+
+Para executar:
+
+```bash
+java NomeDoArquivo
+```
+
+Substitua `NomeDoArquivo` pelo nome da classe correspondente ao exercício.
+
+## Conclusão
+
+O desenvolvimento dos exercícios permitiu colocar em prática os principais conceitos relacionados aos laços de repetição em Java.
+
+As atividades contribuíram para o aprimoramento do raciocínio lógico, da manipulação de variáveis e da utilização de estruturas de controle.
+
+Além disso, a comparação entre diferentes tipos de laço ajudou a compreender em quais situações cada estrutura oferece maior clareza e praticidade.
+
+## Status do projeto
+
+**Concluído.**
+
+Os 10 exercícios foram finalizados, juntamente com o estudo comparativo proposto no desafio extra.
