@@ -1,147 +1,99 @@
-# Exercícios de Laços de Repetição em Java
+# Laços de Repetição em Java
 
-## Sobre o projeto
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-Este projeto reúne 10 exercícios práticos desenvolvidos em Java, com foco na aplicação das estruturas de repetição `for`, `while` e `do while`.
+Lista de exercícios resolvidos para praticar as três estruturas de repetição do Java: `for`, `while` e `do while`. São 10 exercícios e um desafio extra, no qual três deles foram resolvidos com dois laços diferentes para comparar qual versão fica mais simples de entender.
 
-As atividades foram concluídas com o objetivo de fortalecer os conhecimentos em lógica de programação, manipulação de variáveis, contadores, acumuladores e estruturas de controle.
+## Conceitos praticados
 
-## Tecnologias utilizadas
+- Estruturas de repetição `for`, `while` e `do while`
+- Contadores (`i++`, `i--`) e acumuladores (`soma += i`)
+- Operador de resto `%` para identificar números pares e ímpares
+- Leitura de dados do teclado com `Scanner`
+- Condição de parada e prevenção de laço infinito
 
-- **Linguagem:** Java
-- **Kit de desenvolvimento:** JDK (Java Development Kit)
-- **Paradigma:** Programação imperativa
-- **Conceitos:** Lógica de programação e estruturas de repetição
+## Estrutura do projeto
 
-## Exercícios desenvolvidos
+```
+exercicios-lacos-java/
+├── Exercicio01.java ... Exercicio10.java   # os 10 exercícios da lista
+├── Desafio04.java                         # Soma de 1 até 100: for × while
+├── Desafio09.java                         # Tentativas de login: for × while
+├── Desafio10.java                         # Menu: do while × while
+└── README.md
+```
 
-### 1. Contagem de 1 até 10
+Cada arquivo tem seu próprio método `main` e pode ser executado separadamente.
 
-Implementado um programa que utiliza um laço de repetição para exibir os números de 1 até 10 em ordem crescente.
+## Exercícios
 
-### 2. Contagem regressiva
+| Nº | Exercício | Laço usado | O que o programa faz |
+|----|-----------|------------|----------------------|
+| 01 | Contagem de 1 até 10 | `for` | Imprime os números de 1 a 10 |
+| 02 | Contagem regressiva | `for` (decrementando) | Conta de 10 até 0 e exibe "Fim da contagem" |
+| 03 | Tabuada | `for` | Mostra a tabuada de `numero` de 1 a 10 |
+| 04 | Soma de 1 até 100 | `for` + acumulador | Soma os números de 1 a 100 (resultado: 5050) |
+| 05 | Números pares | `for` + `%` | Imprime os pares de 1 a 50 |
+| 06 | Números ímpares | `for` + `%` | Imprime os ímpares de 1 a 50 |
+| 07 | Contador de vendas | `for` + acumulador | Soma R$ 50,00 por venda (8 vendas = R$ 400.0) |
+| 08 | Caixa registradora | `for` + acumulador | Soma R$ 20,00 por produto (5 produtos = R$ 100.0) |
+| 09 | Tentativas de login | `while` | Tenta o login enquanto `tentativas < 3` e avisa quando atinge o limite |
+| 10 | Menu | `do while` | Exibe o menu e lê a opção até o usuário escolher 3 (Sair) |
 
-Desenvolvido um programa que realiza uma contagem regressiva de 10 até 0, exibindo a mensagem "Fim da contagem" ao término.
+Nos exercícios 7 e 8, o total é calculado somando o valor a cada volta do laço, sem usar multiplicação, como pede o enunciado.
 
-### 3. Tabuada
+## Desafio extra: mesmo problema, laços diferentes
 
-Criado um programa responsável por calcular e apresentar a tabuada de um número inteiro, realizando multiplicações de 1 até 10.
+| Exercício | Versões | Mais simples | Por quê |
+|-----------|---------|--------------|---------|
+| 04 – Soma de 1 até 100 | `for` × `while` | `for` | Início, condição e incremento ficam em uma única linha. No `while` essas partes ficam espalhadas, e esquecer o `i++` gera um laço infinito. |
+| 09 – Tentativas de login | `for` × `while` | `while` | Lê exatamente como o enunciado ("enquanto tentativas < 3") e se adapta a um login real, que pararia ao acertar a senha. |
+| 10 – Menu | `do while` × `while` | `do while` | Executa antes de testar, então o menu aparece pelo menos uma vez. No `while` foi preciso iniciar `opcao = 0` só para conseguir entrar no laço. |
 
-### 4. Soma de 1 até 100
+### Conclusão
 
-Implementado um programa que utiliza uma variável acumuladora e um laço de repetição para somar todos os números inteiros de 1 até 100.
+| Laço | Quando usar |
+|------|-------------|
+| `for` | Quando se sabe quantas vezes o código vai repetir |
+| `while` | Quando a repetição depende de uma condição |
+| `do while` | Quando o bloco precisa executar pelo menos uma vez |
 
-**Resultado obtido:** 5050.
+## Como executar
 
-### 5. Números pares
+**Pré-requisito:** JDK 8 ou superior (testado com o JDK 21).
 
-Desenvolvido um programa que identifica e apresenta os números pares compreendidos entre 1 e 50.
+### Pela IDE (IntelliJ, NetBeans, Eclipse ou VS Code)
 
-### 6. Números ímpares
+1. Abra a pasta do projeto na IDE ou copie os arquivos `.java` para a pasta `src` de um projeto Java.
+2. Abra o exercício desejado e execute o método `main` (botão Run).
 
-Implementado um programa que identifica e exibe os números ímpares existentes no intervalo de 1 até 50.
+### Pelo terminal
 
-### 7. Contador de vendas
+```bash
+cd exercicios-lacos-java
+javac -encoding UTF-8 *.java
+java Exercicio04
+```
 
-Criada uma simulação de faturamento baseada na quantidade de vendas realizadas, considerando o valor fixo de R$ 50,00 por venda.
+Troque `Exercicio04` pelo nome da classe que quiser executar.
 
-O cálculo do faturamento foi realizado utilizando uma estrutura de repetição.
+## Exemplos de saída
 
-### 8. Caixa registradora
+```
+$ java Exercicio04
+A soma de 1 até 100 é: 5050
+```
 
-Desenvolvido um sistema simples de caixa registradora que simula a adição de produtos a um carrinho de compras.
+```
+$ java Exercicio10
+1 - Cadastrar usuário
+2 - Listar usuários
+3 - Sair
+Escolha uma opção: 3
 
-O programa utiliza um laço de repetição para acumular os valores e apresentar o total da compra.
+Sistema encerrado
+```
 
-### 9. Tentativas de login
+## Autor
 
-Implementada uma simulação de autenticação que controla a quantidade de tentativas de login.
-
-O programa permite até três tentativas e apresenta uma mensagem informando quando o limite estabelecido é atingido.
-
-### 10. Menu interativo
-
-Desenvolvido um menu utilizando a estrutura `do while`, disponibilizando três opções:
-
-1. Cadastrar usuário
-2. Listar usuários
-3. Sair
-
-O menu permanece em execução até que o usuário selecione a opção 3, encerrando o sistema.
-
----
-
-## Desafio extra — Comparação entre estruturas de repetição
-
-O desafio extra foi desenvolvido com o objetivo de comparar diferentes estruturas de repetição aplicadas a um mesmo problema.
-
-Os exercícios escolhidos foram:
-
-- **Exercício 4:** Soma dos números de 1 até 100.
-- **Exercício 9:** Tentativas de login.
-- **Exercício 10:** Menu interativo.
-
-### Comparação dos laços
-
-| Exercício | Estruturas comparadas | Análise |
-|---|---|---|
-| 4 — Soma de 1 até 100 | `for` e `while` | O `for` apresenta uma estrutura mais compacta para percorrer intervalos conhecidos. |
-| 9 — Tentativas de login | `while` e `for` | O `while` enfatiza a condição de continuidade, enquanto o `for` facilita o controle de um número fixo de tentativas. |
-| 10 — Menu interativo | `do while` e `while` | O `do while` é mais intuitivo para menus, pois garante a primeira exibição antes da verificação da condição. |
-
-### Conclusão do desafio
-
-A comparação permitiu compreender que diferentes estruturas de repetição podem ser utilizadas para alcançar resultados equivalentes.
-
-O laço `for` mostrou-se mais adequado para situações com uma quantidade definida de repetições.
-
-O `while` destacou-se por sua flexibilidade no controle da execução por meio de condições.
-
-Já o `do while` apresentou maior praticidade em situações que exigem pelo menos uma execução, como menus interativos.
-
-A escolha da estrutura mais adequada depende das necessidades do problema e da clareza que se deseja alcançar no código.
-
----
-
-## Conhecimentos adquiridos
-
-Durante o desenvolvimento das atividades, foram praticados os seguintes conceitos:
-
-- Estruturas de repetição `for`, `while` e `do while`;
-- Declaração e manipulação de variáveis;
-- Operadores aritméticos e relacionais;
-- Utilização de contadores e acumuladores;
-- Definição de condições de parada;
-- Controle de fluxo;
-- Organização e legibilidade do código;
-- Resolução de problemas utilizando lógica de programação.
-
-## Como executar o projeto
-
-Para executar os exercícios, é necessário ter o Java Development Kit (JDK) instalado no computador.
-
-**1.** Abra um terminal na pasta que contém os arquivos Java.
-
-**2.** Compile o exercício desejado utilizando o comando:
-
-`javac NomeDoArquivo.java`
-
-**3.** Execute o programa compilado:
-
-`java NomeDoArquivo`
-
-Substitua `NomeDoArquivo` pelo nome da classe Java correspondente ao exercício.
-
-## Conclusão
-
-O desenvolvimento dos exercícios proporcionou uma melhor compreensão das estruturas de repetição em Java e de suas aplicações em diferentes situações.
-
-As atividades contribuíram para o aprimoramento do raciocínio lógico, da organização do código e da capacidade de resolver problemas utilizando programação.
-
-O desafio extra complementou o aprendizado ao permitir a comparação entre diferentes abordagens para a resolução de um mesmo problema.
-
-## Status do projeto
-
-**Projeto concluído.**
-
-Todos os 10 exercícios foram finalizados, juntamente com o desafio extra envolvendo os exercícios 4, 9 e 10.
+Desenvolvido por **Gustavo Steferson de Souza Rocha**, estudante de Análise e Desenvolvimento de Sistemas.
